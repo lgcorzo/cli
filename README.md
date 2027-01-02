@@ -69,17 +69,18 @@ This repository (`lgcorzo/cli`) is maintained under `@lgcorzo` as a critical ele
    Maintains continuous strict compliance with global enterprise standards including the **EU AI Act**, **SOC 2 Type II**, and **ISO 25059**. Operates under a zero-CVE SLA with mandatory daily automated vulnerability scanning via `govulncheck` and static code analysis via CodeQL.
 
 4. **Ecosystem Interoperability**:
-   Seamlessly integrates with all 38 repositories in the Sovereign MinIO Ecosystem under `@lgcorzo`, guaranteeing seamless compilation, shared flag standards, and unified operational behaviors.
+   Seamlessly integrates with the `@lgcorzo` Sovereign Storage & Dark Gravity ecosystem, guaranteeing seamless compilation, shared flag standards, and unified operational behaviors.
 
-### Sovereign Ecosystem Component Map
+<!--DG:ECOSYSTEM-POINTER-->
+## Dark Gravity & Sovereign Storage Ecosystem
 
-| Component Category | Repositories in `@lgcorzo` | Role & Description |
-| :--- | :--- | :--- |
-| **Core Storage Engine** | `minio`, `minio-go/v7`, `madmin-go` | High-throughput distributed object storage engine and official Go SDKs. |
-| **Security & Cryptography** | `kes`, `kms-go`, `sio`, `sha256-simd` | Key Management System (KES), hardware-accelerated encryption, and cryptographic primitives. |
-| **Data Formats & Helpers** | `cli`, `pkg`, `filepath`, `color`, `s3-check` | Minimalist CLI framework, path handling, terminal output, and protocol verification tooling. |
-| **Infrastructure & Ops** | `operator`, `directpv`, `console`, `sidekick` | Kubernetes Operator, direct-attached storage driver, management UI, and load balancing. |
-| **Performance Acceleration**| `simdjson-go`, `dsv`, `blake2b-simd` | High-performance SIMD-accelerated parsing and hashing libraries for AI processing pipelines. |
+This repository is an actively maintained component of the **@lgcorzo Sovereign Storage & Dark Gravity Portfolio** (`63` public repositories: `61` active + `2` archived; `22` non-fork + `41` forks, with `lgcorzo/kes` archived `FROZEN_READONLY`).
+
+Rather than duplicating the full multi-repository catalog inside each fork, the canonical, CI-verified repository map and fork governance policy are maintained in one place:
+- **Canonical Repository Map**: <https://lgcorzo.github.io/REPOSITORIES.md>
+- **Fork Governance & Policy**: <https://lgcorzo.github.io/fork-policy.html>
+- **Unified Ecosystem Portal**: <https://lgcorzo.github.io/start-here/>
+<!--/DG:ECOSYSTEM-POINTER-->
 
 ### Automated CI/CD Maintenance Architecture
 
